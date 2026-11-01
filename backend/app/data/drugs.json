@@ -1,5 +1,5 @@
 {
-  "version": "2026.10.01-full",
+  "version": "2026.11.01-full",
   "source": "RxClass/NLM (todas las clases ATC) + curaduria (curated_drugs.json).",
   "note": "Generado por enrich.py. La curaduria vive en curated_drugs.json.",
   "drugs": [
@@ -1715,6 +1715,15 @@
       ],
       "syn": [
         "apazone"
+      ]
+    },
+    {
+      "name": "Apitegromab",
+      "inn": "apitegromab",
+      "atc": "M09AX",
+      "tags": [],
+      "syn": [
+        "apitegromab"
       ]
     },
     {
@@ -3887,6 +3896,15 @@
       "tags": [],
       "syn": [
         "calcium silicate"
+      ]
+    },
+    {
+      "name": "Camizestrant",
+      "inn": "camizestrant",
+      "atc": "L02BA",
+      "tags": [],
+      "syn": [
+        "camizestrant"
       ]
     },
     {
@@ -23677,6 +23695,15 @@
       "tags": [],
       "syn": [
         "tebentafusp"
+      ]
+    },
+    {
+      "name": "Tebipenem pivoxil",
+      "inn": "tebipenem pivoxil",
+      "atc": "J01DH",
+      "tags": [],
+      "syn": [
+        "tebipenem pivoxil"
       ]
     },
     {
